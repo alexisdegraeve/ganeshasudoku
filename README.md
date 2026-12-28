@@ -1,40 +1,66 @@
 # Ganesha Sudoku
 
-Welcome to **Ganesha Sudoku**, a themed version of the classic Sudoku puzzle game — inspired by the symbolism of Ganesha, the remover of obstacles and patron of wisdom. May this game bring you focus, clarity, and enjoyment.
+A friendly Sudoku game with a Ganesha-inspired look and feel.
 
-## 🎮 About the Game
+## About the game
 
-Ganesha Sudoku is a modern, elegant implementation of the traditional Sudoku game. It provides a smooth and intuitive experience thanks to a clean design and simple interactions.
+Ganesha Sudoku is a simple, relaxing way to play the classic Sudoku puzzle in your browser.  
+Pick a difficulty, fill the grid, and try to complete the puzzle without making too many mistakes.
 
-This project was developed using **Vite.js (React.js)** for fast performance and modern frontend structure, along with **Chakra UI** for accessible, beautiful UI components.
+The game app is located in the [`ganesha-sudoku/`](./ganesha-sudoku/) folder.
 
-## 🧩 How to Play Sudoku
+## How to play
 
-Sudoku is a logic-based number placement puzzle. The objective is to fill a 9×9 grid so that:
+1. Click **New Game**.
+2. Choose a difficulty: **Easy**, **Medium**, **Hard**, or **Expert**.
+3. Fill the 9x9 grid with numbers from **1 to 9**.
 
-* Each **row** contains all digits from **1 to 9** (no duplicates).
-* Each **column** contains all digits from **1 to 9**.
-* Each **3×3 sub-grid** (called a "box" or "region") also contains the digits **1 to 9**.
+The rules are simple:
+- Each **row** must contain every number from 1 to 9 (no repeats).
+- Each **column** must contain every number from 1 to 9 (no repeats).
+- Each **3x3 box** must contain every number from 1 to 9 (no repeats).
 
-No guessing is required — only logic!
+How to place a number:
+- Click a number at the bottom of the screen to select it.
+- Then click an empty cell in the grid to place it.
+- If the number is correct, it stays in the cell. If not, it counts as a mistake.
 
-## 🌟 Ganesha Theme
+Good to know:
+- You can make up to **2 mistakes**. On the **3rd mistake**, the game is over.
+- A **timer** shows how long you have been playing.
+- You **win** when the whole grid is filled correctly.
 
-The game features a Ganesha-inspired aesthetic, symbolizing:
+## How to run the project
 
-* **Wisdom** to solve logical challenges
-* **Patience** to complete the grid step by step
-* **Good fortune** throughout your puzzle journey
+Make sure you have [Node.js](https://nodejs.org/) installed.
 
-May Lord Ganesha guide you through each challenge as you clear obstacles and complete the puzzle.
+1. Open the project folder:
+   ```bash
+   cd ganesha-sudoku
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open the local URL shown in your terminal (usually `http://localhost:5173`).
 
-## 🛠️ Technologies Used
+### Other useful commands
 
-* **Vite.js (React.js)** — for fast builds and modern JavaScript development.
-* **Chakra UI** — for beautiful, accessible, and customizable components.
+- `npm run build` — create a production build
+- `npm run preview` — preview the production build locally
+- `npm run lint` — check the code with ESLint
 
-## 🙏 Enjoy the Game
+## Technologies used
 
-Wishing you a pleasant and mindful Sudoku experience.
+- **React** — builds the game interface
+- **TypeScript** — adds type safety to the code
+- **Vite** — provides a fast development server and build tool
+- **Chakra UI** — provides ready-to-use UI components
 
-**Have fun, and may wisdom lead your moves!**
+## Have fun
+
+Take your time, think step by step, and enjoy solving the puzzle.

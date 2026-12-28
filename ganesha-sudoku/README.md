@@ -1,73 +1,60 @@
-# React + TypeScript + Vite
+# Ganesha Sudoku
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A friendly Sudoku game with a Ganesha-inspired look and feel.
 
-Currently, two official plugins are available:
+## About the game
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Ganesha Sudoku is a simple, relaxing way to play the classic Sudoku puzzle in your browser.  
+Pick a difficulty, fill the grid, and try to complete the puzzle without making too many mistakes.
 
-## React Compiler
+## How to play
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Click **New Game**.
+2. Choose a difficulty: **Easy**, **Medium**, **Hard**, or **Expert**.
+3. Fill the 9x9 grid with numbers from **1 to 9**.
 
-## Expanding the ESLint configuration
+The rules are simple:
+- Each **row** must contain every number from 1 to 9 (no repeats).
+- Each **column** must contain every number from 1 to 9 (no repeats).
+- Each **3x3 box** must contain every number from 1 to 9 (no repeats).
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+How to place a number:
+- Click a number at the bottom of the screen to select it.
+- Then click an empty cell in the grid to place it.
+- If the number is correct, it stays in the cell. If not, it counts as a mistake.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Good to know:
+- You can make up to **2 mistakes**. On the **3rd mistake**, the game is over.
+- A **timer** shows how long you have been playing.
+- You **win** when the whole grid is filled correctly.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## How to run the project
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Make sure you have [Node.js](https://nodejs.org/) installed.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open the local URL shown in your terminal (usually `http://localhost:5173`).
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Other useful commands
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- `npm run build` — create a production build
+- `npm run preview` — preview the production build locally
+- `npm run lint` — check the code with ESLint
+
+## Technologies used
+
+- **React** — builds the game interface
+- **TypeScript** — adds type safety to the code
+- **Vite** — provides a fast development server and build tool
+- **Chakra UI** — provides ready-to-use UI components
+
+## Have fun
+
+Take your time, think step by step, and enjoy solving the puzzle.

@@ -234,21 +234,21 @@ function Game() {
                
                  {!started && !newGame && !rules && <div className="logo-play">
                     <img src={LogoPlayPath} alt="Logo" width={148} height={148} className="rotate360" />
-                    <Button colorScheme="pink" onClick={() => StartNewGame()}>▶ New Game</Button>
-                    <Button colorScheme="pink" onClick={ShowRules}>Rules</Button>
+                    <Button colorPalette="pink" onClick={() => StartNewGame()}>▶ New Game</Button>
+                    <Button colorPalette="pink" onClick={ShowRules}>Rules</Button>
                  </div>}
                 {!started && newGame && <div className="levels">
                 
-                    <Button colorScheme="pink" onClick={() => SetMode(0)}>Easy</Button>
-                    <Button colorScheme="pink" onClick={() => SetMode(1)}>Medium</Button>
-                    <Button colorScheme="pink" onClick={() => SetMode(2)}>Hard</Button>
-                    <Button colorScheme="pink" onClick={() => SetMode(3)}>Expert</Button>
+                    <Button colorPalette="pink" onClick={() => SetMode(0)}>Easy</Button>
+                    <Button colorPalette="pink" onClick={() => SetMode(1)}>Medium</Button>
+                    <Button colorPalette="pink" onClick={() => SetMode(2)}>Hard</Button>
+                    <Button colorPalette="pink" onClick={() => SetMode(3)}>Expert</Button>
                 </div>
                 }
                 {started && (!playNumbers.slice(1).every(n => n === 0) && wrong < 3) &&
 
                     <div className="stop-button">
-                    <Button colorScheme="red" onClick={StopGame}><div className="icon-button"><span className="square-icon">■</span></div></Button>
+                    <Button colorPalette="red" onClick={StopGame}><div className="icon-button"><span className="square-icon">■</span></div></Button>
                     </div>    
 
                 }
@@ -264,7 +264,7 @@ function Game() {
                         <li>❌ You cannot change the numbers given at the start</li>
                         <li>🏆 You win when the whole grid is correctly filled</li>
                     </ul>
-                    <Button colorScheme="pink" onClick={HideRules}>OK</Button>
+                    <Button colorPalette="pink" onClick={HideRules}>OK</Button>
                 </div>
             )
             }
@@ -280,7 +280,7 @@ function Game() {
                         <div className="win-lose">
                             <img src={WinPath} alt="Win" width={148} height={148} />
                             <p>You <span className="pink">Win</span>!</p>
-                            <Button colorScheme="pink" onClick={StopGame}>▶ Restart</Button>
+                            <Button colorPalette="pink" onClick={StopGame}>▶ Restart</Button>
                         </div>
                     </>
                 )
@@ -302,7 +302,7 @@ function Game() {
                                 .filter(item => item.count > 0)
                                 .map((item) => (
                                     <Button
-                                        colorScheme="pink"
+                                        colorPalette="pink"
                                         key={item.index}
                                         className={nbSelected === item.index ? 'button-selected' : 'button-normal'}
                                         onClick={() => changeNbSelected(item.index)}
@@ -325,7 +325,7 @@ function Game() {
                     <div className="win-lose">
                         <img src={LosePath} alt="Logo" width={148} height={148} />
                         <p>You <span  className="red">lose!</span></p>
-                        <Button colorScheme="pink" onClick={StopGame}>▶ Restart</Button>
+                        <Button colorPalette="pink" onClick={StopGame}>▶ Restart</Button>
                     </div>
                 </>
 

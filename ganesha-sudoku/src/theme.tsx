@@ -1,15 +1,16 @@
-// theme.js
-import { extendTheme } from "@chakra-ui/react";
+﻿import { createSystem, defaultConfig, defineConfig } from "@chakra-ui/react";
 
-const theme = extendTheme({
-  fonts: {
-    heading: "'Nunito', sans-serif",   // 👈 change la font des headings
-    body: "'Nunito', sans-serif",      // optionnel
-  },
-  body: {
-    backgroundColor: "#000",
-    color: "white",
+const config = defineConfig({
+  theme: {
+    tokens: {
+      fonts: {
+        heading: { value: "'Nunito', sans-serif" },
+        body: { value: "'Nunito', sans-serif" },
+      },
+    },
   },
 });
 
-export default theme;
+const system = createSystem(defaultConfig, config);
+
+export default system;
